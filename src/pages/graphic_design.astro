@@ -1,0 +1,34 @@
+---
+import Footer from '../components/Footer.astro';
+import Header from '../components/Header.astro';
+
+---
+
+<!DOCTYPE html>
+<html lang='en'>
+    <head>
+        <meta charset="UTF-8">
+        <title>graphic_design</title>
+        <meta name="viewport" content = "width=device-width, initial-scale=1.0" >
+        <link rel="icon" type="image/png" href="star.png">
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <Header />
+        <main>
+            <h1>Graphic Design</h1>
+            <hr>
+            <portfolio-grid>
+                <port-item>
+                    <img src="src/assets/lifebook.png" alt="2 pages that say "Off-Campus Transportation Tips" as poart of a larger publication">
+                    <a href="lifebook.html">APIMEDA Lifebook</a>
+                </port-item>
+                <port-item>
+                    <img src="src/assets/parkitecture.jpg" alt="Hand drawn elevation drawings of a building with large windows, with indoor trees">
+                    <a href="boreal_landing.html">Boreal Landing: Adventure Park Design</a>
+                </port-item>
+            </portfolio-grid>
+        </main>
+        <Footer />
+    </body>
+</html>
