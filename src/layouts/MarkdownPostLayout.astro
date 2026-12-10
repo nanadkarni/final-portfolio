@@ -1,0 +1,19 @@
+---
+const { frontmatter } = Astro.props;
+import Footer from '../components/Footer.astro';
+import Header from '../components/Header.astro';
+---
+<html>
+    <head>
+        <meta charset="utf-8" />
+    </head>
+    <body>
+    <Header />
+        <h1>{frontmatter.title}</h1>
+        <img src={frontmatter.image.url} width="400" alt={frontmatter.image.alt} />
+        <h3>Date: {frontmatter.date}</h3>
+        <h3>Project Type: {frontmatter.projectType}</h3>
+        <p>{frontmatter.description}</p>
+    <Footer />
+    </body>
+</html>

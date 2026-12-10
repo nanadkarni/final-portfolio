@@ -1,0 +1,53 @@
+---
+import Footer from '../components/Footer.astro';
+import Header from '../components/Header.astro';
+
+---
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset='UTF-8'>
+        <title>Recipe</title>
+        <meta name="viewport" content = "width=device-width, initial-scale=1.0">
+        <link rel="icon" type="image/png" href="star.png">
+        <link rel="stylesheet" href="style.css">
+        <script src='../recipeScaler.js'></script>
+    </head>
+    <body>
+        <Header />
+            <hgroup>
+                <h1>Snickerdoodles</h1>
+                <h2>These Snickerdoodles will make all your friends love you!</h2>
+                <p>Original recipe from <a href="https://www.hummingbirdhigh.com/2020/12/snickerdoodle-recipe-without-cream-of-tartar.html">Hummingbird High</a>, ever so slightly adapted</p>
+            </hgroup>
+            <br><hr><br>
+            <section id="recipe">
+                <h2>How to make Snickerdoodle cookies</h2>
+                <form id = "scaler" method="POST" action = "recipe.html">
+                    <label for="servings">How many cookies do you want to make?</label>
+                    <input id= "servings" name ="servings" type = "number">
+                    <span id="status-zone"></span>
+                    <button type="submit">Scale!</button>
+                </form>
+                <section id = "ingredients">
+                    <h3>For the dough</h3>
+                    <ul>
+                        <li>15g Flour</li>
+                </section>  
+                <section id= "instructions">
+                    <ol>
+                        <li>Place a tray in the oven (yes, already) and preheat the oven to 375°F/190°C. Line two sheet pans with parchment paper.</li>
+                        <li>Cream together the butter and sugar till light and fluffy</li>
+                        <li>Add egg and vanilla and combine</li>
+                        <li>Combine in the dry ingredients(flour, baking powder,salt, spices), don't overmix. Now you have a dough.</li>
+                        <li>To make the topping, mix together some sugar and cinnamon in a separate bowl</li>
+                        <li>Roll the dough into balls, roll it completely in the cinnamon sugar, and place it on the hot tray from the oven</li>
+                        <li>Bake for about 12 minutes, till edges are slightly browned. It should be puffy</li>
+                        <li>Let it cool on the pan for at least 10 minutes, then enjoy!</li>
+                    </ol>
+                </section>
+            </section>
+        <Footer />
+    </body>
+
+</html>

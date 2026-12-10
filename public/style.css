@@ -20,6 +20,8 @@
 }
 
 
+
+
 body{
 	color:black;
 	background-color: var(--offwhite);
@@ -227,4 +229,55 @@ port-item:hover{
 }
 
 
+.art-grid {
+  columns: 3;
+  column-gap: 1.5rem;
+  padding: 0;
+  margin: 2rem 0;
+  li{
+    list-style-type: none;
+    margin-bottom: 1rem;
+  }
+  img{
+      width: 100%;
+      aspect-ratio: auto;
+      object-fit: cover;
+      border-radius: 8px;
+    }
+}
 
+
+#coaster-list li{
+	display: grid;
+	grid-template-columns: 1fr 1.5fr;
+	align-items: center;
+	gap: 2rem;
+	justify-content: center;
+	font-size: 1.3em;
+	wait-time{
+		font-size: 0.8em;
+		margin: 0 1rem 1rem;
+	}
+}
+
+wait-time-display {
+    display:grid;
+    background: var(--paleyellow);
+	border-radius: 1em;
+}
+
+#recipe{
+	background-color: var(--palepink);
+	h2{
+		color: var(--maroon);
+		font-family: var(--heading-font);
+	}
+}
+
+#servings{
+	width: 20vw;
+}
+
+ol{
+	list-style-position: inside;
+}

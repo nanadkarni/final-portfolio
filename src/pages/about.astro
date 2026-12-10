@@ -1,6 +1,10 @@
 ---
 import Footer from '../components/Footer.astro';
 import Header from '../components/Header.astro';
+import WaitTimeDisplay from '../components/WaitTime.astro';
+import BaseLayout from "../layouts/BaseLayout.astro";
+
+
 
 ---
 
@@ -14,7 +18,7 @@ import Header from '../components/Header.astro';
         <meta name="viewport" content = "width=device-width, initial-scale=1.0" >
         <link rel="icon" type="image/png" href="star.png">
         <link rel="stylesheet" href="style.css">
-        <script src="theme.js" defer></script>
+        <script src='../waitTimeFetcher.js'></script>
        </head>
     <body>
         <Header />
@@ -23,20 +27,36 @@ import Header from '../components/Header.astro';
             <h1>I'm a designer with a passion for creating experiences!</h1>
             <section>
                 <p>Originally from Singapore, I'm currently a fourth-year at UC San Diego, pursuing a 
-                    <strong>B.S. in Cognitive Science with a specialization in Design and Interaction</strong>, with 
-                    minors in Computer Science and Theatre. <br />I have loved both <em>theme parks</em> 
+                    <strong> B.S. in Cognitive Science with a specialization in Design and Interaction</strong>, with 
+                    minors in Computer Science and Theatre. <br />I have loved both <em>theme parks</em>  
                     and <em>design</em> from a young age, and am eager to expand my horizons professionally in 
                     these spaces! I thrive in interdisciplinary environments and love creative 
                     collaboration to realise incredible ideas!</p>
             </section>
             <section>
                 <h2>My Top 5 Favourite Rollercoasters!</h2>
-                <ol>
-                    <li>Flying Dinosaur - Universal Studios Japan</li>
-                    <li>Hakugei - Nagashima Spa Land</li>
-                    <li>Velocicoaster - Universal's Islands of Adventure</li>
-                    <li>Wildcat's Revenge - Hersheypark</li>
-                    <li>Ghostrider - Knott's Berry Farm</li>
+                <ol id="coaster-list">
+                    <li>
+                        1. Flying Dinosaur - Universal Studios Japan
+                        <WaitTimeDisplay rideName = "Flying Dinosaur" rideId = "9fcbfbff-3212-42d4-83ce-02912477037d"/>
+                    </li>
+
+                    <li>
+                        2. Hakugei - Nagashima Spa Land
+                        <WaitTimeDisplay rideName = "Hakugei" rideId = "s9fcbfbff-3212-42d4-83ce-02912477037d"/>
+                    </li>
+                    <li>
+                        3. Velocicoaster - Universal's Islands of Adventure
+                        <WaitTimeDisplay rideName = "Velocicoaster" rideId = "61079a31-4165-4fb0-b36f-c01c5971f80a"/>
+                    </li>
+                    <li>
+                        4. Wildcat's Revenge - Hersheypark
+                        <WaitTimeDisplay rideName = "Wildcat's Revenge" rideId = "7018ed2b-5c1e-4e35-95cd-c14e67a3a19e"/>
+                    </li>
+                    <li>
+                        5. Ghostrider - Knott's Berry Farm
+                        <WaitTimeDisplay rideName= "Ghostrider" rideId= "ab058c94-3bc3-4944-b4b5-c5c76de73575"/>
+                    </li>
                 </ol>
             </section>
             </main>

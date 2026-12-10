@@ -1,0 +1,15 @@
+---
+const platform = "github";
+const username = "withastro";
+interface Props {
+  rideName: string;
+  rideId: string;
+}
+
+const { rideName, rideId } = Astro.props;
+---
+
+<wait-time-display>
+  <button class="fetch-wait-time">What is the current wait time for {rideName}?</button>
+  <wait-time class="wait-time" ride-id={rideId} hidden>Loading Wait Time...</wait-time>
+</wait-time-display>

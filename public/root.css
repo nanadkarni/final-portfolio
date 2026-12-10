@@ -2,19 +2,19 @@
 
 @font-face {
 	font-family: "Slackey";
-	src: url("/src/assets/Slackey-Regular.ttf");
+	src: url("/src/assets/fonts/Slackey-Regular.ttf");
 }
 
 @font-face {
 	font-family: "Dongle";
-	src: url("/src/assets/Dongle-Regular.ttf");
+	src: url("/src/assets/fonts/Dongle-Regular.ttf");
   font-style: normal;
   font-display: swap;
 }
 
 @font-face {
 	font-family: "Dongle";
-	src: url("/src/assets/Dongle-Italic.ttf");
+	src: url("/src/assets/fonts/Dongle-Italic.ttf");
   font-style: italic;
   font-display: swap;
 }
@@ -38,3 +38,4 @@
   --subheading-font: "Dongle","Montserrat" sans-serif;
 
 }
+

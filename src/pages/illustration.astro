@@ -1,6 +1,11 @@
 ---
 import Footer from '../components/Footer.astro';
 import Header from '../components/Header.astro';
+import { getCollection } from "astro:content";
+import MarkdownPostLayout from "../layouts/MarkdownPostLayout.astro";
+
+const pageTitle = "Art & more";
+const allPosts = await getCollection("art");
 
 ---
 <!DOCTYPE html>
@@ -14,6 +19,19 @@ import Header from '../components/Header.astro';
     </head>
     <body>
     <Header />
+    <main>
+        <h1>Art & More!</h1>
+        <ul class="art-grid">
+            {allPosts.map((post) => (
+            <li class="art-card">
+                <a href={`/${post.id}`}>
+                    <img src={post.data.image.url} alt={post.data.image.alt} loading="lazy"/>
+                    <p>{post.data.title}</p>
+                </a>
+            </li>
+                ))}
+            </ul>
+    </main>
     <Footer />
     </body>
 </html>
