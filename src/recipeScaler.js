@@ -47,7 +47,7 @@ async function sendRecipeScale(){
                         <li>${baseRecipe.salt * multiplier}tsp Salt</li>
                         <li>${baseRecipe.butter * multiplier}g Butter</li>
                         <li>${baseRecipe.sugar * multiplier}g Sugar</li>
-                        <li>${baseRecipe.egg * multiplier}g Eggs</li>
+                        <li>${baseRecipe.egg * multiplier} Eggs</li>
                         <li>${baseRecipe.vanilla * multiplier}tsp Vanilla Extract</li>
                     </ul>
 `               ;
