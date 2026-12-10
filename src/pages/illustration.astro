@@ -24,7 +24,7 @@ const allPosts = await getCollection("art");
         <ul class="art-grid">
             {allPosts.map((post) => (
             <li class="art-card">
-                <a href={`/${post.id}`}>
+                <a href={`/final-portfolio/${post.id}/`}>
                     <img src={post.data.image.url} alt={post.data.image.alt} loading="lazy"/>
                     <p>{post.data.title}</p>
                 </a>
