@@ -278,6 +278,6 @@ wait-time-display {
 	width: 20vw;
 }
 
-ol{
+ol, ul{
 	list-style-position: inside;
 }

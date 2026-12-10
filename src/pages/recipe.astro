@@ -25,17 +25,14 @@ import Header from '../components/Header.astro';
                 <h2>How to make Snickerdoodle cookies</h2>
                 <form id = "scaler" method="POST" action = "recipe.html">
                     <label for="servings">How many cookies do you want to make?</label>
-                    <input id= "servings" name ="servings" type = "number">
+                    <input id= "servings" name ="servings" type = "number" min = 5>
                     <span id="status-zone"></span>
                     <button type="submit">Scale!</button>
                 </form>
                 <section id = "ingredients">
-                    <h3>For the dough</h3>
-                    <ul>
-                        <li>15g Flour</li>
-                    </ul>
                 </section>  
                 <section id= "instructions">
+                <h2>Instructions</h2>
                     <ol>
                         <li>Place a tray in the oven (yes, already) and preheat the oven to 375°F/190°C. Line two sheet pans with parchment paper.</li>
                         <li>Cream together the butter and sugar till light and fluffy</li>
