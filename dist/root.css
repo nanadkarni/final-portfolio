@@ -1,0 +1,41 @@
+/* Root File w/ globals */
+
+@font-face {
+	font-family: "Slackey";
+	src: url("/src/assets/fonts/Slackey-Regular.ttf");
+}
+
+@font-face {
+	font-family: "Dongle";
+	src: url("/src/assets/fonts/Dongle-Regular.ttf");
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+	font-family: "Dongle";
+	src: url("/src/assets/fonts/Dongle-Italic.ttf");
+  font-style: italic;
+  font-display: swap;
+}
+
+:root {
+    /* Colours */
+  --maroon: #70103a;
+  --offwhite: #F1EFEA;
+  --offblack: #223843;
+  --peach: #D77A61;
+  --darkpeach:#ba6047;
+  --blueish: #4A7B9D;
+  --paleteal: #bff9ff;
+  --palepink: #ffe8e5;
+  --paleyellow: #fdffe5;
+
+ 
+  /* Fonts */
+  --font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  --heading-font: "Slackey", "Impact", serif;
+  --subheading-font: "Dongle","Montserrat" sans-serif;
+
+}
+
