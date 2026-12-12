@@ -26,16 +26,15 @@ My collection is on the [illustrations page](/src/pages/illustration.astro), wit
 
 5. AI Code Review (Gave my waitTimeFetcher.js function)
 
-<img src="./AI 1.png" width = 400px/>
-<img src="./AI 2.png" width = 400px/>
-<img src="./AI 3.png" width = 400px/>
+<img src="./AI 1.png" width = 600px/>
+<img src="./AI 2.png" width = 600px/>
+<img src="./AI 3.png" width = 600px/>
 
-    The AI pointed out that all 'caught' errors currently display the same generic message, which is true, and could lead to issues with maintainability for future developers not knowing the exact roots of issues. This is fair enough, as my current catch statement is the following: 
-    ```
-     catch (error) {
+The AI pointed out that all 'caught' errors currently display the same generic message, which is true, and could lead to issues with maintainability for future developers not knowing the exact roots of issues. This is fair enough, as my current catch statement is the following: 
+
+    catch (error) {
             this._error= "unfortch, we could not find the ride wait time right now! consider going to the park to find out ;D"
             this._data = null;
             console.error("Could not load the message.", error);
         }  
-    ```
-    It also says "I would recommend keeping the actual error information separate from the user-facing message.",  as I save the error message in a variable, and print that to the console, but it's fix for the catch statement doesn't actually change this. Also, I do keep them separarate error message is only printed to the console for devlopers, users get a custom message.
+It also says "I would recommend keeping the actual error information separate from the user-facing message.",  as I save the error message in a variable, and print that to the console, but it's fix for the catch statement doesn't actually change this. Also, I do keep them separarate error message is only printed to the console for devlopers, users get a custom message.
