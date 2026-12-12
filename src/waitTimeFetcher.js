@@ -9,6 +9,8 @@ class WaitTime extends HTMLElement {
     async connectedCallback() {
         const rideId = this.getAttribute('ride-id');
         const button = this.previousElementSibling;
+        const link = button ? button.previousElementSibling : null;
+        link.hidden = true;
         if (!rideId) {
             console.error("Missing ride ID");
             this._error = "Missing ride ID.";
