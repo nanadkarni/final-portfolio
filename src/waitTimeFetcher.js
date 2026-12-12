@@ -12,9 +12,10 @@ class WaitTime extends HTMLElement {
         if (!rideId) {
             console.error("Missing ride ID");
             this._error = "Missing ride ID.";
-            return;h
+            return;
         }
-        button.addEventListener("click",async()=>{
+        button.addEventListener("click",async(event)=>{
+            event.preventDefault(); 
             this.hidden = false;
             this.textContent = "Loading wait time..."; 
             await this.loadWaitTime(rideId);
