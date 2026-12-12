@@ -24,6 +24,9 @@ My collection is on the [illustrations page](/src/pages/illustration.astro), wit
 
     At build time, the header, and footer are prerendered, and the the body of the page is rendered at that time.
 
+4. (A)
+    If the theme park wait times API was frequently unavailable, (and this add on might just generally be useful) and I had more time, I would include a local time display to each ride, as they are in different time zones/parks have different opening hours. Since wait times update rather frequently, and also the api responds to when the park is closed rather fast, it is not a huge concern to have 'out of date' information. I could include a fallback with a link to a live wait time tracking website, as well as the website of the parks themsevles, though usually to ge tthe information from the original source, you need to download an app. 
+
 5. AI Code Review (Gave my waitTimeFetcher.js function)
 
 <img src="./AI 1.png" width = 600px/>
