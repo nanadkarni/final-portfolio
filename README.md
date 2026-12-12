@@ -1,4 +1,19 @@
 # ReadMe
+
+## Build & Preview Instructions
+Node Version Used: v24.16.0
+Command to Install Dependencies: npm install
+Command to build site: npm run build
+Command to preview: npm run preview
+Output Folder Name: /dist
+
+## Rebuild Checks
+The shared components are the [header](/src/components/Header.astro), including the navigation bar, and the [footer](/src/components/Footer.astro). All the pages contain it, for checking, two examples are my [homepage](/src/pages/index.astro), and my [about page](/src/pages/about.astro).
+
+My collection is on the [illustrations page](/src/pages/illustration.astro), with new markdown files being added to [/art](/src/pages/art/) updating that page.
+
+
+
 ## HW Part 4 - Technical Interview Questions
 
 1. My website is for potential hiring managers, as well as peers/young professionals who are also trying to break into the theme park industry.  One task a visitor could come to my site to do is to look at my portfolio projects, for example, they may want to look at my illusrations. Starting at my homepage, they can click on the 'art & more' tab in the navigation bar, they would see a collection of my artwork, from which they could then look at my individual project pages for more detail.
@@ -9,10 +24,18 @@
 
     At build time, the header, and footer are prerendered, and the the body of the page is rendered at that time.
 
+5. AI Code Review (Gave my waitTimeFetcher.js function)
 
-## Build & Preview Instructions
-Node Version Used: v24.16.0
-Command to Install Dependencies: npm install
-Command to build site: npm run build
-Command to preview: npm run preview
-Output Folder Name: /dist
+<img src="./AI 1.png" width = 400px/>
+<img src="./AI 2.png" width = 400px/>
+<img src="./AI 3.png" width = 400px/>
+
+    The AI pointed out that all 'caught' errors currently display the same generic message, which is true, and could lead to issues with maintainability for future developers not knowing the exact roots of issues. This is fair enough, as my current catch statement is the following: 
+    ```
+     catch (error) {
+            this._error= "unfortch, we could not find the ride wait time right now! consider going to the park to find out ;D"
+            this._data = null;
+            console.error("Could not load the message.", error);
+        }  
+    ```
+    It also says "I would recommend keeping the actual error information separate from the user-facing message.",  as I save the error message in a variable, and print that to the console, but it's fix for the catch statement doesn't actually change this. Also, I do keep them separarate error message is only printed to the console for devlopers, users get a custom message.
